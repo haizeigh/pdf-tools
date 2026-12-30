@@ -6,6 +6,11 @@ const articles = [
   { path: '/blog/jpg-to-pdf', title: 'How to Convert JPG to PDF (Convert Images to PDF for Free)', desc: 'Turn images into PDF documents' },
   { path: '/blog/pdf-to-jpg', title: 'How to Convert PDF to JPG (Extract PDF Pages as Images for Free)', desc: 'Extract PDF pages as high-quality images' },
   { path: '/blog/split-pdf', title: 'How to Split a PDF into Multiple Files (Extract Pages for Free)', desc: 'Separate PDF pages into individual files' },
+  { path: '/blog/merge-pdf-offline', title: 'How to Merge PDF Files Without Uploading (100% Offline in Your Browser)', desc: 'Privacy-first merging for contracts, medical records and financial documents' },
+  { path: '/blog/password-protect-pdf', title: 'How to Password-Protect a PDF Without Installing Software', desc: 'Add password encryption free, right in your browser' },
+  { path: '/blog/extract-images-from-pdf', title: 'How to Extract Images from a PDF Without Uploading It', desc: 'Pull original-quality images out of any PDF, locally' },
+  { path: '/blog/add-page-numbers-to-pdf', title: 'How to Add Page Numbers to a PDF for Free (Browser-Based)', desc: 'Bottom-center numbering with a custom start number in ten seconds' },
+  { path: '/blog/why-is-my-pdf-so-large', title: 'Why Is My PDF So Large? 7 Real Causes (and How to Shrink It)', desc: 'Diagnose oversized PDFs and fix them without uploading anything' },
 ];
 
 export function BlogHomePage() {

@@ -23,6 +23,11 @@ import { JpgToPDFBlogPage } from './pages/blog/JpgToPDFBlogPage';
 import { PdfToJpgBlogPage } from './pages/blog/PdfToJpgBlogPage';
 import { FeedbackButton } from './components/features/FeedbackButton';
 import { SplitPDFBlogPage } from './pages/blog/SplitPDFBlogPage';
+import { MergeOfflineBlogPage } from './pages/blog/MergeOfflineBlogPage';
+import { PasswordProtectBlogPage } from './pages/blog/PasswordProtectBlogPage';
+import { ExtractImagesBlogPage } from './pages/blog/ExtractImagesBlogPage';
+import { PageNumbersBlogPage } from './pages/blog/PageNumbersBlogPage';
+import { WhyPdfLargeBlogPage } from './pages/blog/WhyPdfLargeBlogPage';
 
 function App() {
   return (
@@ -52,6 +57,11 @@ function App() {
             <Route path="/blog/jpg-to-pdf" element={<JpgToPDFBlogPage />} />
             <Route path="/blog/pdf-to-jpg" element={<PdfToJpgBlogPage />} />
             <Route path="/blog/split-pdf" element={<SplitPDFBlogPage />} />
+            <Route path="/blog/merge-pdf-offline" element={<MergeOfflineBlogPage />} />
+            <Route path="/blog/password-protect-pdf" element={<PasswordProtectBlogPage />} />
+            <Route path="/blog/extract-images-from-pdf" element={<ExtractImagesBlogPage />} />
+            <Route path="/blog/add-page-numbers-to-pdf" element={<PageNumbersBlogPage />} />
+            <Route path="/blog/why-is-my-pdf-so-large" element={<WhyPdfLargeBlogPage />} />
           </Routes>
         </main>
         <Footer />
