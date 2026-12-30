@@ -1,0 +1,2 @@
+- [Cloudflare GraphQL 流量查询](cloudflare-graphql-analytics.md) — REST Analytics 已下线；count 勿乘 sampleInterval；token 1h 先刷新
+- [部署验证与代理](aixiot-deploy-verify.md) — push 后查 gh commit status；线上验证走代理；SPA 内容要 grep bundle
