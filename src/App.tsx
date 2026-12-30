@@ -28,6 +28,7 @@ import { PasswordProtectBlogPage } from './pages/blog/PasswordProtectBlogPage';
 import { ExtractImagesBlogPage } from './pages/blog/ExtractImagesBlogPage';
 import { PageNumbersBlogPage } from './pages/blog/PageNumbersBlogPage';
 import { WhyPdfLargeBlogPage } from './pages/blog/WhyPdfLargeBlogPage';
+import { WatermarkPdfBlogPage } from './pages/blog/WatermarkPdfBlogPage';
 
 function App() {
   return (
@@ -62,6 +63,7 @@ function App() {
             <Route path="/blog/extract-images-from-pdf" element={<ExtractImagesBlogPage />} />
             <Route path="/blog/add-page-numbers-to-pdf" element={<PageNumbersBlogPage />} />
             <Route path="/blog/why-is-my-pdf-so-large" element={<WhyPdfLargeBlogPage />} />
+            <Route path="/blog/add-watermark-to-pdf" element={<WatermarkPdfBlogPage />} />
           </Routes>
         </main>
         <Footer />

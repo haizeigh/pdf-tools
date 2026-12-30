@@ -11,6 +11,7 @@ const articles = [
   { path: '/blog/extract-images-from-pdf', title: 'How to Extract Images from a PDF Without Uploading It', desc: 'Pull original-quality images out of any PDF, locally' },
   { path: '/blog/add-page-numbers-to-pdf', title: 'How to Add Page Numbers to a PDF for Free (Browser-Based)', desc: 'Bottom-center numbering with a custom start number in ten seconds' },
   { path: '/blog/why-is-my-pdf-so-large', title: 'Why Is My PDF So Large? 7 Real Causes (and How to Shrink It)', desc: 'Diagnose oversized PDFs and fix them without uploading anything' },
+  { path: '/blog/add-watermark-to-pdf', title: 'How to Add a Watermark to a PDF for Free (No Software, No Upload)', desc: 'Stamp DRAFT, CONFIDENTIAL or your brand across every page, with opacity control' },
 ];
 
 export function BlogHomePage() {
